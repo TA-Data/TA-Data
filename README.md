@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Tanzim Abir! 
 
-<!--
-**TA-Data/TA-Data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm an aspiring Data Analyst interested in using data to uncover
+insights, identify trends, and support data-driven decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm developing my analytical skills through hands-on projects
+involving data cleaning, SQL analysis, and data visualization.
+
+## Skills & Tools
+
+- **SQL:** MySQL
+- **Data Visualization:** Tableau
+- **Other Tools:** Excel
+
+## Featured Projects
+
+### 1. [Olist E-Commerce Data Analysis](https://github.com/TA-Data/olist-ecommerce-analysis)
+
+An end-to-end data analytics project using the Olist Brazilian
+E-Commerce dataset.
+
+The project explores sales performance, product categories,
+customer purchasing behavior, and delivery operations using SQL and Tableau.
+
+**Tools:** MySQL, Tableau
+
+- [View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/tanzim.abir/viz/OlistE-CommercePerformanceDashboard_17965209276560/OlistE-CommercePerformanceDashboard)
+
+
+## Contact
+
+- Email: tanzimabir98@gmail.com
+- LinkedIn: www.linkedin.com/in/tanzim-abir-794657274
